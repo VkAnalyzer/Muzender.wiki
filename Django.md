@@ -1,3 +1,3 @@
 # Good documentation and tutorials:
-djbook.ru
-tutorial.djangogirls.org
+* djbook.ru
+* tutorial.djangogirls.org
