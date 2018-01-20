@@ -1,15 +1,10 @@
-music similarity:
+Music similarity:
 https://labrosa.ee.columbia.edu/millionsong/lastfm
 
-some metadata:
+Some metadata:
 https://www.kaggle.com/artimous/every-song-you-have-heard-almost
 
-user-song rate data:
-https://labrosa.ee.columbia.edu/millionsong/tasteprofile
-
-
-
-Checked, have artist names, Asian audience:
+User-song, Asian audience:
 https://www.kaggle.com/c/kkbox-music-recommendation-challenge/data
 
 1M song dataset (MSD), checked lots of additional meta information (?no user ratings):
