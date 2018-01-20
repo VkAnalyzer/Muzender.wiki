@@ -18,4 +18,4 @@ user, song, play_count triplets:
 https://labrosa.ee.columbia.edu/millionsong/tasteprofile
 
 Checked, similar track pairs, no user ratings, could be used with MSD database:
-https://labrosa.ee.columbia.edu/millionsong/lastfm#getting
+https://labrosa.ee.columbia.edu/millionsong/lastfm
